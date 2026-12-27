@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="ShareX 2026 logo" width="96"></p>
 <h1 align="center">ShareX 2026</h1>
 <p align="center">Free open-source screen capture, screen recorder and sharing tool for Windows with built-in OCR and an image editor</p>
+<p align="center"><b>ShareX 2026 22.5.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -97,6 +98,14 @@ By default they are saved under Documents\ShareX with subfolders for screenshots
 Yes. The Custom uploader lets you define a request URL, multipart or binary body, headers and the JSON or text field that holds the returned link, so a private server or an S3-compatible bucket works the same way as a public host.
 
 </details>
+
+<details>
+<summary>Where can I download ShareX 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the ShareX 2026 22.5.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: sharex 2026 free download, sharex 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
