@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_sharex-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ShareX 2026 is the current Windows release of the open-source capture tool, version 22.5.0, published on 26 November 2026. It handles the whole chain in one window: grab a region, window, monitor or scrolling page, annotate it in the built-in editor, run OCR over it, upload it and copy the link. The same tool records the screen to MP4, GIF or WebM through FFmpeg and converts between formats.
@@ -25,7 +25,7 @@ Automation is what separates ShareX from a simple snipping tool. After-capture t
 ![ShareX main window with the capture task list on the left and the after-capture task panel on the right](screenshots/sharex-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_sharex-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -119,7 +119,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_sharex-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
