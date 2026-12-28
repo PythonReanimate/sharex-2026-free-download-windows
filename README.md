@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="ShareX 2026 logo" width="96"></p>
 <h1 align="center">ShareX 2026</h1>
 <p align="center">Free open-source screen capture, screen recorder and sharing tool for Windows with built-in OCR and an image editor</p>
-<p align="center"><b>ShareX 2026 22.5.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>ShareX 2026 22.5.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-22.5.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,13 +22,14 @@ Automation is what separates ShareX from a simple snipping tool. After-capture t
 
 ## Screenshots
 
-![ShareX main window with the capture task list on the left and the after-capture task panel on the right](screenshots/sharex_main_window.png)
+![ShareX main window with the capture task list on the left and the after-capture task panel on the right](screenshots/sharex-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 - Capture modes cover full screen, a single monitor, the active window, a dragged region, a lightened region with a magnifier, a scrolling web page and a fixed-size frame. Hotkeys can be set per task.
 - Screen recording writes MP4, WebM, GIF or MKV through FFmpeg, with optional audio from the system or a microphone and an on-screen cursor overlay. The recorder can also stream the desktop over HTTP.
 - OCR runs locally on AI-powered PaddleOCR, recognizes over 100 languages without language packs, keeps paragraph structure and outlines recognized text on the image so a click copies that region.
@@ -36,7 +39,7 @@ Automation is what separates ShareX from a simple snipping tool. After-capture t
 - The history window keeps every capture with thumbnails and actions for re-upload, edit, OCR, copy or delete, and 22.5.0 adds searchable text from OCR to each entry.
 - Utility tools built into the same package include color picker, screen color picker, hash checker, QR code generator and reader, image combiner, video converter, DNS changer and a task scheduler for timed captures.
 
-## How it works
+## How to install
 
 1. Press the download button on this page and save the installer from the landing page, then run it and follow the wizard for the 64-bit Windows build.
 2. Start ShareX from the tray icon. The first window offers a wizard for hotkeys, after-capture tasks and default file paths; keep the defaults or pick your own.
@@ -118,6 +121,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: sharex 2026 · sharex 2026 free download · sharex 2026 full version · sharex 2026 offline installer · sharex 2026 windows 11 · sharex 2026 windows 10 · sharex 2026 setup · sharex 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
