@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ShareX 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for ShareX 2026.">
+<title>ShareX hotkeys do nothing or recording is black</title>
+<meta name="description" content="Check hotkey conflicts, the .NET runtime and the graphics driver before changing capture options.">
 <link rel="canonical" href="https://pythonreanimate.github.io/sharex-2026-free-download-windows/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>ShareX Guide</strong></a><a href="https://github.com/PythonReanimate/sharex-2026-free-download-windows">View on GitHub</a></nav>
 <main>
-<h1>ShareX 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>ShareX hotkeys do nothing or recording is black</h1>
+<p class="lead">Common checks for ShareX 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. Hotkeys do nothing in other applications</h2>
+<p>Open ShareX → Hotkey Settings and confirm the combinations are not taken by another app (OBS, Steam, hardware utilities). Run ShareX as administrator if you need to capture elevated windows.</p>
+<h2>2. Screen recording produces a black frame</h2>
+<p>Update your GPU driver and check the recording encoder in Task Settings → Screen recorder (FFmpeg). Some graphics drivers fail with hardware encoders; try the x264 setting to confirm the source works.</p>
+<h2>3. ShareX does not start after a fresh Windows install</h2>
+<p>Install the .NET 8 Desktop Runtime (x64) first. The installer page on getsharex.com links it. Then start the application again; the error dialog names the missing runtime.</p>
+<h2>4. Screenshots save to the wrong folder</h2>
+<p>Check Task Settings → Image → Save settings, and the Screenshots folder option under Settings → Advanced. Per-task paths override the global folder, so look at the capture task that ran.</p>
+<h2>5. OCR or text recognition does not work</h2>
+<p>OCR uses the Windows language packs. Install the needed OCR language in Windows Settings → Time &amp; language → Language &amp; region → Language options, then choose the task in Task Settings → Tools.</p>
+<h2>6. How to reset ShareX or run it portably</h2>
+<p>Copy the ShareX folder (its config lives next to the exe or under Documents\ShareX). Delete the config files to reset; the portable build keeps everything in the extracted folder.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/PythonReanimate/sharex-2026-free-download-windows">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
