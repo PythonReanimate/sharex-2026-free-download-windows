@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="ShareX 2026 logo" width="96"></p>
-<h1 align="center">ShareX 2026</h1>
+<h1 align="center">ShareX 22.5.0 for Windows 10 and 11 — Installer, capture modes and hotkeys</h1>
 <p align="center">Free open-source screen capture, screen recorder and sharing tool for Windows with built-in OCR and an image editor</p>
 <p align="center"><b>ShareX 2026 22.5.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://getsharex.com/">getsharex.com</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_sharex-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -41,7 +43,7 @@ Automation is what separates ShareX from a simple snipping tool. After-capture t
 
 ## How to install
 
-1. Press the download button on this page and save the installer from the landing page, then run it and follow the wizard for the 64-bit Windows build.
+1. Open the official download page and save the installer from the landing page, then run it and follow the wizard for the 64-bit Windows build.
 2. Start ShareX from the tray icon. The first window offers a wizard for hotkeys, after-capture tasks and default file paths; keep the defaults or pick your own.
 3. Choose a capture mode from the left task menu or press a hotkey: region, window, monitor, scrolling capture or screen recording.
 4. Annotate or run OCR in the editor if needed, then let the after-capture workflow upload the file and put the link on your clipboard.
@@ -105,7 +107,21 @@ Yes. The Custom uploader lets you define a request URL, multipart or binary body
 <details>
 <summary>Where can I download ShareX 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the ShareX 2026 22.5.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: sharex 2026 free download, sharex 2026 download for Windows.
+The official getsharex.com page offers the 22.5.0 installer and a portable download, with the GitHub release notes linked. Download the setup from there and check the .NET 8 desktop runtime requirement. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>ShareX does not start and mentions .NET Desktop Runtime</summary>
+
+Install the .NET 8 Desktop Runtime (x64) from Microsoft, then run the ShareX installer again or start the app. ShareX requires .NET 8 and the runtime is not always present on older Windows installs.
+
+</details>
+
+<details>
+<summary>Which upload destination is used by default?</summary>
+
+The default task uploads to the destination in Task Settings → Image; the built-in defaults point to an anonymous host. Set your own S3, Imgur, FTP or custom uploader under Destinations if you do not want files leaving for a third-party host.
 
 </details>
 
